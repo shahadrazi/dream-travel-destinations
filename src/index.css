@@ -1,0 +1,2 @@
+/* small global resets for index */
+html, body, #root { height: 100%; }
