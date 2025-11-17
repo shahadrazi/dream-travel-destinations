@@ -1,19 +1,20 @@
 # Dream Travel Destinations
 
-A React application showcasing my travel bucket list, built with Vite.
+A React application showcasing my dream travel bucket list, built using Vite.  
+This website highlights the places I want to visit, why they inspire me, and my personal travel goals.
 
-## Links
-- **GitHub Repository:** https://github.com/your-username/dream-travel-destinations
-- **Live Website:** https://your-deployment-url.com
+---
 
-> Replace the links above with your actual GitHub repo and live deployment links after pushing and deploying.
+## 🌍 Live Website  
+https://dream-travel-destinations.vercel.app
 
-## Run Locally
-1. Clone the repository
-2. Run `npm install`
-3. Run `npm run dev`
+## 📌 GitHub Repository  
+https://github.com/shahadrazi/dream-travel-destinations
 
-## Project Structure
-- `index.html` - Vite entry
-- `src/` - React source files (App, styles, main entry)
-- `package.json` - scripts & dependencies
+---
+
+## 🚀 Run the Project Locally
+
+### 1. Clone the Repository
+```bash
+git clone https://github.com/shahadrazi/dream-travel-destinations.git
